@@ -18,7 +18,7 @@ small{font-size:14px;color:#475f77}h1{font-size:clamp(24px,3.2vw,35px);margin:32
 </style><link rel="icon" href="data:,"></head><body><main>
 <nav><strong>BRIGHT<em>–Flash</em>　/　V4.2</strong><div><a href="index.html">六图总览</a><a href="index.html#fig3">Figure 3</a><a href="index.html#fig4">Figure 4</a><a href="index.html#fig5">Figure 5</a></div></nav>
 <h1>计算成本、组织信息与读取预算</h1>
-<p><b>Cancer detection</b>　癌症检出（二分类）　·　<b>Molecular subtyping</b>　分子分型（四分类）</p><small>点击任一子图可回到原图对应位置并试换本地图片。在线试换只在当前主图页面有效。离线版可通过 replace 文件夹保留替换。</small>
+<p><b>Cancer detection</b>　癌症检出（二分类）　·　<b>Molecular subtyping</b>　分子分型（四分类）</p><small>点击子图可回到主图对应区域，查看实验说明。</small>
 <section><h2><b>3a · 3b</b>　单块成本与整片规模</h2>
 <div class="duo"><div><p>参数、计算量和显存分列。参数量与峰值显存未必同向变化。</p><a class="pane" href="index.html#fig3/3a" aria-label="查看主图 3a 单块成本和峰值显存"><div class="crop" style="aspect-ratio:800/295"><img src="Fig3_Efficiency.png" alt="单块成本和峰值显存" style="width:173.12500000%;left:0.00000000%;top:0.00000000%"></div><span>3a　单块成本和峰值显存 ↗</span></a></div><div><p>同一张切片在不同采样设置下，多少候选块实际参与编码？</p><a class="pane" href="index.html#fig3/3b" aria-label="查看主图 3b 完整读取的图块量"><div class="crop" style="aspect-ratio:585/295"><img src="Fig3_Efficiency.png" alt="完整读取的图块量" style="width:236.75213675%;left:-136.75213675%;top:0.00000000%"></div><span>3b　完整读取的图块量 ↗</span></a></div></div></section>
 <section><h2><b>3c · 3d</b>　读写与编码各占多少</h2>
@@ -34,13 +34,5 @@ small{font-size:14px;color:#475f77}h1{font-size:clamp(24px,3.2vw,35px);margin:32
 <section><h2><b>5c</b>　给每个系统相同时间</h2><p>在同一截止时间比较两任务的等权平均 AUROC 和按时完成率。所有模型都可以调整预算，不能剔除超时病例后再计算完成率。</p><a class="pane" href="index.html#fig5/5c" aria-label="查看主图 5c 等时间下的质量与完成率"><div class="crop" style="aspect-ratio:1390/358"><img src="Fig5_Budgets_and_devices.png" alt="等时间下的质量与完成率" style="width:100.00000000%;left:0.00000000%;top:-75.13966480%"></div><span>5c　等时间下的质量与完成率 ↗</span></a></section>
 <section><h2><b>5d · 5e</b>　反查质量门槛，再核对设备</h2><div class="duo"><div><p>癌症检出和分子分型分别设限。AUROC 和灵敏度同时达标，最少花多少时间？</p><a class="pane" href="index.html#fig5/5d" aria-label="查看主图 5d 等质量下的最短时间"><div class="crop" style="aspect-ratio:518/269"><img src="Fig5_Budgets_and_devices.png" alt="等质量下的最短时间" style="width:268.33976834%;left:0.00000000%;top:-233.08550186%"></div><span>5d　等质量下的最短时间 ↗</span></a></div><div><p>不同实体硬件下，批量、显存和预测漂移能否接受？</p><a class="pane" href="index.html#fig5/5e" aria-label="查看主图 5e 跨设备可运行范围"><div class="crop" style="aspect-ratio:872/269"><img src="Fig5_Budgets_and_devices.png" alt="跨设备可运行范围" style="width:159.40366972%;left:-59.40366972%;top:-233.08550186%"></div><span>5e　跨设备可运行范围 ↗</span></a></div></div></section>
 <section><h2><b>5f</b>　连续负载下能否保持稳定</h2><a class="pane" href="index.html#fig5/5f" aria-label="查看主图 5f 连续负载稳定性"><div class="crop" style="aspect-ratio:1390/236"><img src="Fig5_Budgets_and_devices.png" alt="连续负载稳定性" style="width:100.00000000%;left:0.00000000%;top:-379.66101695%"></div><span>5f　连续负载稳定性 ↗</span></a></section>
-</main><script src="replace/files.js"></script>
-<script>
-for(const card of document.querySelectorAll('a.pane')){
- const img=new Image(),k=card.getAttribute('href').split('/').pop();
- if(!hasPanelFile(k)) continue;
- img.alt=k;
- img.onload=()=>{img.style.cssText='position:absolute;inset:0;object-fit:contain;background:white;width:100%;height:100%';card.querySelector('.crop').append(img)};
- img.src='replace/'+k+'.png';
-}
-</script></body></html>
+
+<footer><small>本图集用于展示研究设计。图中数值、曲线与组织图像仅供排版参考。</small></footer></main></body></html>
