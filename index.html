@@ -1,257 +1,145 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BRIGHT-Flash · V4.2 六张主图</title>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRIGHT-Flash · Figure Atlas V4.3</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#17243d;font:15px/1.6 system-ui,"PingFang SC",sans-serif}main{max-width:1540px;padding:18px clamp(12px,3vw,40px) 48px;margin:auto}header,nav,.tools,.linkline,.detail,.tabs,.sub{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}header,.tools,.sub{justify-content:space-between}header{padding-bottom:14px;border-bottom:1px solid #cfd9e4}a{color:#225980;text-decoration:none}a:hover{text-decoration:underline}strong{font-weight:660}header strong{font-size:19px;letter-spacing:-.3px}header strong span,b{color:#ad1973}.fine,small{color:#53667e}small{font-size:13px}nav{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:16px 0}nav a{padding:10px 10px 9px;display:block;border-bottom:3px solid transparent;border-radius:6px 6px 0 0;background:white;white-space:nowrap;font-weight:600;color:#30445d;text-align:center}nav b{font-size:13px;margin-right:8px}nav [aria-current]{background:#17243d;color:white;border-color:#c51b8a}nav [aria-current] b{color:#ffc9e7}h1{font-size:clamp(18px,1.8vw,27px);line-height:1.35;margin:5px 0}p{margin:6px 0 12px}button,.btn{cursor:pointer;color:#243b55;padding:6px 11px;border-radius:6px;border:1px solid #cdd8e4;font:inherit;background:white;display:inline-block}button:hover,.btn:hover{background:#fdf4f9;border-color:#cc5c9c}button:focus-visible,a:focus-visible{outline:3px solid #c51b8a}.tools{margin:12px 0;font-size:14px}.tabs{gap:6px}.tabs button{font-variant-numeric:tabular-nums;min-width:42px}.tabs .current{box-shadow:0 0 0 2px #c51b8a inset;color:#a51764;font-weight:bold}.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,33%);gap:22px;align-items:start}aside{position:sticky;top:12px}#selected{background:white;border-left:3px solid #c51b8a;padding:18px 20px;margin:10px 0 15px;border-radius:3px}#selected h2{font-size:21px;line-height:1.35;margin:8px 0 14px}.stamp{font-size:12px;color:#316a76;background:#e3f1f3;padding:2px 6px;border-radius:4px}#view{border:1px solid #dee5ed;background:white;max-height:calc(100vh - 48px);overflow:auto}#sheet{width:100%;position:relative;margin:auto}#base{display:block;width:100%;height:auto}#sheet.fit{max-width:calc((100vh - 58px)*var(--ratio))}#sheet.large{width:var(--pixels)}.hit{position:absolute;background:transparent;padding:0;border:0;border-radius:0;overflow:hidden}.hit:hover,.hit:focus-visible,.hit.active{outline:2px solid #bb1779;outline-offset:-2px;background:transparent}#guide{border-top:1px solid #dbe3eb;padding-top:10px}#guide p{color:#516981;font-size:14px}code{font-size:13px}#all{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}#all a{background:white;display:block;padding:14px;border:1px solid #d6dfe6}#all img{width:100%;height:auto;display:block;margin-bottom:8px}footer{padding-top:22px;font-size:13px;color:#546678}details{margin:13px 0}summary{cursor:pointer;font-weight:600}[hidden]{display:none!important}
-@media(max-width:900px){.work{grid-template-columns:1fr}aside{position:static}nav{grid-template-columns:repeat(3,1fr);font-size:14px}#all{grid-template-columns:1fr 1fr}.tabs button{min-width:35px}#view{max-height:74vh}#sheet.fit{max-width:calc(73vh*var(--ratio))}nav a{padding:7px 1px}nav b{margin-right:4px}}
-@media(max-width:440px){nav{font-size:12px}.linkline{font-size:13px}#all{grid-template-columns:1fr}}
-@media print{body,main{background:white;margin:0;padding:0}main>*:not(article):not(#all),aside{display:none}#all{grid-template-columns:1fr 1fr}#all a{break-inside:avoid}.work{display:block}#view{overflow:visible;max-height:none;border:0}#sheet,#sheet.large,#sheet.fit{width:100%;max-width:100%}.hit.active{outline:none}}
+:root{--ink:#142942;--muted:#536b81;--line:#dce4eb;--pink:#ba147d;--deep:#961960;--teal:#087d79;--wash:#f5f8fa;--blue:#2a5e86;--white:white}
+*{box-sizing:border-box}html{font:15px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink);background:var(--wash);font-variant-numeric:tabular-nums}body,h1,h2,h3,p,figure{margin:0}
+a{color:var(--blue);text-decoration:none}a:hover{color:var(--pink)}button,.btn{appearance:none;background:white;color:var(--ink);font:inherit;border:1px solid #ced9e2;border-radius:7px;cursor:pointer;padding:7px 12px}button:hover,.btn:hover{background:#f5f8fc;color:var(--pink);border-color:#dfb4cf}
+button:focus-visible,a:focus-visible{outline:3px solid #68a8da;outline-offset:3px}button:disabled{cursor:default;opacity:.45}.primary{background:var(--ink);color:white;border-color:var(--ink)}.primary:hover{background:#204661;color:white}a,button{touch-action:manipulation}
+[hidden]{display:none!important}img{display:block;max-width:100%}header{background:white;border-bottom:1px solid var(--line)}
+.wrap{width:min(1520px,94%);margin:auto}.flex,.row{display:flex;align-items:center;gap:10px}.row{justify-content:space-between;flex-wrap:wrap}.logo{display:flex;align-items:center;gap:11px;color:var(--ink);font-size:20px;letter-spacing:-.55px;font-weight:720}.logo span{color:var(--pink)}.logo small{color:var(--muted);font-weight:480;font-size:14px;letter-spacing:.1px;border-left:1px solid #d5dce4;padding-left:13px}
+.top{padding:18px 0 12px}.top .links{gap:20px;font-size:14px;flex-wrap:wrap}.links a{font-weight:530}nav{display:flex;gap:clamp(8px,2.7vw,55px);overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+nav a{padding:11px 1px 10px;border-bottom:3px solid transparent;color:#475e73;font-size:14px;font-weight:580}nav a.active{color:var(--pink);border-color:var(--pink)}nav b{font:600 12px monospace;color:inherit;margin-right:7px}
+main{padding-bottom:35px}.intro{padding:28px 0 22px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;color:var(--pink);font-weight:730}h1{font-size:clamp(23px,2.45vw,36px);letter-spacing:-.7px;line-height:1.36;margin:5px 0 7px}p,.soft{color:var(--muted)}.intro a{font-size:14px}.intro .side{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.card{background:white;border:1px solid var(--line);border-radius:11px;box-shadow:0 2px 4px #1a375003;overflow:hidden;color:var(--ink);transition:border .18s,box-shadow .18s}.card:hover{border-color:#bf80a7;box-shadow:0 4px 16px #3245600d}.card .image{padding:14px 17px 12px;display:grid;place-items:center;aspect-ratio:1.23}.card .image img{width:100%;height:100%;object-fit:contain}.caption{padding:15px 19px 18px;border-top:1px solid #e5ebef}.caption h2{font-size:17px;line-height:1.45;margin:5px 0;letter-spacing:-.2px}.caption p{font-size:13px;line-height:1.6}.figid{font-size:12px;letter-spacing:.9px;font-weight:730;color:var(--pink)}.count{color:var(--muted);font-size:12px}
+.foot{font-size:13px;color:var(--muted);padding:20px 0;border-top:1px solid var(--line);margin-top:24px}.foot .flex{flex-wrap:wrap;gap:18px}
+.toolbar{padding:17px 0 15px}.toolbar h1{margin:0;font-size:clamp(18px,1.8vw,25px)}.toolbar .flex{font-size:13px;flex-wrap:wrap;gap:6px}.toolbar b{font-size:17px;color:var(--pink);margin-right:9px}.work{display:grid;grid-template-columns:minmax(0,1fr) clamp(308px,27vw,404px);align-items:start;gap:18px}
+#viewport,.aside{border:1px solid var(--line);border-radius:10px;background:white}
+#viewport{overflow:auto;padding:10px;max-height:calc(100vh - 190px);min-height:370px}
+.paper{margin:0 auto;position:relative;aspect-ratio:var(--r);width:min(100%, max(450px,calc((100vh - 218px) * var(--r))));background:white}.paper.fitwidth{width:100%}.paper.pix{width:var(--px)}#base{width:100%;height:auto}
+.hit{position:absolute;padding:0;border:0;background:none;display:block;border-radius:0;overflow:hidden}.hit:hover{background:#c51b8a06}.hit[aria-pressed=true]:after,.hit:hover:after{content:"";pointer-events:none;position:absolute;inset:1px;box-shadow:inset 0 0 0 2px #ca348abb;background:#c51b8a03;border-radius:3px}.hit:focus-visible{outline-offset:-4px}
+.aside{padding:19px}.tabs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:5px}.tabs a{text-align:center;line-height:32px;border-radius:5px;background:#eff4f7;font-weight:640;font-size:13px}.tabs a.active{background:var(--pink);color:white}
+#panelName{font-size:20px;line-height:1.38;margin:16px 0 6px;letter-spacing:-.4px}#pid{color:var(--pink);margin-right:7px}.stageTag{color:var(--teal);font-size:13px}.preview{background:#fff;text-align:center;display:flex;width:100%;justify-content:center;align-items:center;overflow:hidden;border:1px solid #e1e7ec;margin-top:14px;padding:7px;border-radius:6px;cursor:zoom-in}.crop{position:relative;overflow:hidden;max-width:100%;width:100%;margin:auto;aspect-ratio:var(--pr)}.crop img{max-width:none;position:absolute}
+.hint{font-size:12px;color:var(--muted);margin:6px 0 10px}.aside h3{margin:15px 0 4px;font-size:13px;font-weight:720;color:var(--blue);letter-spacing:.3px}.aside p{font-size:14px;color:#233e55;line-height:1.72}
+.next{margin-top:15px;display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--muted)}.next b{white-space:nowrap;color:var(--ink)}.next a{white-space:nowrap;margin-left:auto}.aside details{font-size:13px;color:var(--muted);margin-top:11px}summary{cursor:pointer}.aside details p{color:var(--muted);font-size:13px;margin:7px 0}
+dialog{padding:20px;border:0;border-radius:12px;color:var(--ink);width:min(96vw,1460px)}dialog::backdrop{background:#0b233ec9}dialog h2{font-size:17px}dialog .row{margin:0 0 14px}#modalImage .crop{width:min(100%,calc(73vh * var(--pr)))}.plain{padding:4px 8px;font-size:13px}.link{border:0;background:none;padding:0;color:var(--blue);font-weight:570;cursor:pointer}.arrow{font-size:15px;color:var(--pink)}
+#compare h2{font-size:18px}#compare .comparison{align-items:start}#compare .comparison a{display:block}#compare .caption{padding:18px}#compare .caption p{min-height:62px;margin-top:6px}#compare .spots{padding:0 17px 18px;display:flex;gap:6px;flex-wrap:wrap}#compare .spots a{font-size:12px;padding:4px 7px;background:#f0f5f9;border-radius:5px}
+@media(min-width:1550px){.wrap{width:min(1660px,92%)}.caption h2{font-size:19px}}
+@media(max-width:1130px){.grid{gap:12px}.aside{padding:14px}.work{gap:12px}.caption{padding:13px 15px}.caption h2{font-size:16px}.card .image{padding:10px}nav{gap:24px}}
+@media(max-width:930px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work{grid-template-columns:1fr}.intro{padding:20px 0}.paper{width:100%}#viewport{max-height:none;min-height:0}.preview .crop{width:min(100%,calc(190px * var(--pr)))}.next{flex-wrap:wrap}.next a{margin-left:0}#compare .comparison{grid-template-columns:1fr}.top .links{gap:14px;font-size:13px}.top{padding:12px 0 5px}.intro p{font-size:14px}nav{gap:19px}.toolbar{padding:12px 0}.aside{scroll-margin:12px}}
+@media(max-width:630px){.grid{grid-template-columns:1fr;gap:16px}.logo{font-size:18px}.logo small{font-size:13px}.wrap{width:93%}.toolbar .flex{gap:5px}.toolbar button,.toolbar .btn{font-size:12px;padding:6px 8px}.intro .side{gap:10px}.caption p{font-size:14px}.aside{padding:16px}.top .links{width:100%;justify-content:space-between}.nav{gap:20px}#viewport{padding:4px}.intro h1{font-size:24px;line-height:1.4}.foot{gap:12px}.toolbar b{font-size:15px}.next{display:block}.next b,.next a{display:block;margin:5px 0}}
+@media print{header,.toolbar,.aside,.foot,.next,dialog,.intro,.hit:after{display:none!important}body,html{background:white}.wrap,.paper,.paper.pix,.paper.fitwidth{width:100%}.work{display:block}#viewport{border:0;overflow:visible;padding:0;max-height:none;min-height:0}.grid{grid-template-columns:repeat(2,1fr)}.card{break-inside:avoid}@page{size:landscape;margin:8mm}}
 
-.source{display:block;overflow-wrap:anywhere;margin-bottom:10px}
-#all a{border-radius:8px;transition:box-shadow .14s ease}
-#all a:hover{box-shadow:0 4px 12px #24385214;text-decoration:none}
-#all strong,#all small{display:block;padding:2px 6px}
-#all small{line-height:1.55}
-#all a img{object-fit:contain;aspect-ratio:1.22;background:white;margin-bottom:12px}
-#all,#work{align-items:stretch}
-#work{align-items:start}#view{min-width:0}
-@media (min-width:901px){#all{gap:18px}.work{grid-template-columns:minmax(0, 1fr) minmax(290px,328px)}}
-@media print{footer{display:none!important}#view{border:0}.hit,.hit:hover,.hit.active{outline:0!important}}
- .quick{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:14px;padding:0 0 13px;margin:0 0 16px;border-bottom:1px solid #dbe3eb}.quick span{color:#455d75}.quick i{font-style:normal;color:#b21973}.quick div{display:flex;flex-wrap:wrap;gap:6px 15px;margin-left:auto}.quick a{font-weight:600;white-space:nowrap}.agentLink{color:#a91670} @media(max-width:1200px){.quick div{margin-left:0}} @media print{.quick{display:none}} 
-.anchor{position:absolute;top:0;left:0;width:1px;height:1px}
-article,.description{display:none}
-.anchor:target ~ #all{display:none}
-nav .figure-link{font-variant-numeric:tabular-nums}
-.intro{margin-top:8px}
-.plate{position:relative;width:100%;margin:0 auto;background:white}
-.plate img{width:100%;height:auto;display:block}
-.viewport{border:1px solid #d8e0ea;background:#fff;min-width:0}
-aside{min-width:0}
-.description{background:#fff;border-left:3px solid #b61479;padding:14px 18px;margin:0 0 16px}
-.description h2{margin:4px 0 10px;line-height:1.45;font-size:20px}
-.description p:last-child{margin-bottom:0}
-.tabs a{background:white;border-radius:5px;border:1px solid #cdd8e4;min-width:40px;padding:5px 8px;text-align:center;font-weight:600}
-.tabs a:hover{color:#a51764;border-color:#ba498a}
-.hit{display:block;box-shadow:none}
-.hit:hover,.hit:focus-visible{outline:2px solid #b11473;outline-offset:-2px}
-.more{padding:12px 0;font-size:14px;color:#526981}
-#all a{padding:11px 11px 15px;min-width:0}
-#all a:hover{border-color:#c31d83}
-#all small{font-size:14px}
-@media(max-width:900px){.work{gap:16px}.description{margin:0}.quick,.quick div{font-size:13px}.quick span{overflow-wrap:anywhere}aside{position:static}}
-@media(max-width:540px){header strong{font-size:17px}.tools .detail{gap:8px}.tabs a{min-width:34px}nav a{font-size:12px}nav b{margin-right:3px}.tools{gap:10px}.tabs{gap:5px}.quick{margin-bottom:10px}nav{margin:9px 0}.more{display:none}.work{gap:10px}.quick div{gap:6px 12px}}
-@media print{header,nav,.quick,.tools,.intro,aside,footer,.hit,.anchor{display:none!important}article .work{display:block}.viewport{border:0}.plate img{max-height:95vh;object-fit:contain}.anchor:target~#all{display:none!important}}
-.group1:target ~ .view1{display:block}
-.group1:target ~ nav .n1{background:#17243d;color:white;border-color:#c51b8a}
-.group1:target ~ nav .n1 b{color:#ffc9e7}
-.target1a:target ~ .view1 .desc1a{display:block}
-.target1a:target ~ .view1 .hit1a{outline:2px solid #b11473;outline-offset:-2px}
-.target1a:target ~ .view1 .tab1a{background:#a6166a;border-color:#a6166a;color:white}
-.target1b:target ~ .view1 .desc1b{display:block}
-.target1b:target ~ .view1 .hit1b{outline:2px solid #b11473;outline-offset:-2px}
-.target1b:target ~ .view1 .tab1b{background:#a6166a;border-color:#a6166a;color:white}
-.target1c:target ~ .view1 .desc1c{display:block}
-.target1c:target ~ .view1 .hit1c{outline:2px solid #b11473;outline-offset:-2px}
-.target1c:target ~ .view1 .tab1c{background:#a6166a;border-color:#a6166a;color:white}
-.target1d:target ~ .view1 .desc1d{display:block}
-.target1d:target ~ .view1 .hit1d{outline:2px solid #b11473;outline-offset:-2px}
-.target1d:target ~ .view1 .tab1d{background:#a6166a;border-color:#a6166a;color:white}
-.target1e:target ~ .view1 .desc1e{display:block}
-.target1e:target ~ .view1 .hit1e{outline:2px solid #b11473;outline-offset:-2px}
-.target1e:target ~ .view1 .tab1e{background:#a6166a;border-color:#a6166a;color:white}
-.target1f:target ~ .view1 .desc1f{display:block}
-.target1f:target ~ .view1 .hit1f{outline:2px solid #b11473;outline-offset:-2px}
-.target1f:target ~ .view1 .tab1f{background:#a6166a;border-color:#a6166a;color:white}
-.group2:target ~ .view2{display:block}
-.group2:target ~ nav .n2{background:#17243d;color:white;border-color:#c51b8a}
-.group2:target ~ nav .n2 b{color:#ffc9e7}
-.target2a:target ~ .view2 .desc2a{display:block}
-.target2a:target ~ .view2 .hit2a{outline:2px solid #b11473;outline-offset:-2px}
-.target2a:target ~ .view2 .tab2a{background:#a6166a;border-color:#a6166a;color:white}
-.target2b:target ~ .view2 .desc2b{display:block}
-.target2b:target ~ .view2 .hit2b{outline:2px solid #b11473;outline-offset:-2px}
-.target2b:target ~ .view2 .tab2b{background:#a6166a;border-color:#a6166a;color:white}
-.target2c:target ~ .view2 .desc2c{display:block}
-.target2c:target ~ .view2 .hit2c{outline:2px solid #b11473;outline-offset:-2px}
-.target2c:target ~ .view2 .tab2c{background:#a6166a;border-color:#a6166a;color:white}
-.target2d:target ~ .view2 .desc2d{display:block}
-.target2d:target ~ .view2 .hit2d{outline:2px solid #b11473;outline-offset:-2px}
-.target2d:target ~ .view2 .tab2d{background:#a6166a;border-color:#a6166a;color:white}
-.target2e:target ~ .view2 .desc2e{display:block}
-.target2e:target ~ .view2 .hit2e{outline:2px solid #b11473;outline-offset:-2px}
-.target2e:target ~ .view2 .tab2e{background:#a6166a;border-color:#a6166a;color:white}
-.target2f:target ~ .view2 .desc2f{display:block}
-.target2f:target ~ .view2 .hit2f{outline:2px solid #b11473;outline-offset:-2px}
-.target2f:target ~ .view2 .tab2f{background:#a6166a;border-color:#a6166a;color:white}
-.target2g:target ~ .view2 .desc2g{display:block}
-.target2g:target ~ .view2 .hit2g{outline:2px solid #b11473;outline-offset:-2px}
-.target2g:target ~ .view2 .tab2g{background:#a6166a;border-color:#a6166a;color:white}
-.group3:target ~ .view3{display:block}
-.group3:target ~ nav .n3{background:#17243d;color:white;border-color:#c51b8a}
-.group3:target ~ nav .n3 b{color:#ffc9e7}
-.target3a:target ~ .view3 .desc3a{display:block}
-.target3a:target ~ .view3 .hit3a{outline:2px solid #b11473;outline-offset:-2px}
-.target3a:target ~ .view3 .tab3a{background:#a6166a;border-color:#a6166a;color:white}
-.target3b:target ~ .view3 .desc3b{display:block}
-.target3b:target ~ .view3 .hit3b{outline:2px solid #b11473;outline-offset:-2px}
-.target3b:target ~ .view3 .tab3b{background:#a6166a;border-color:#a6166a;color:white}
-.target3c:target ~ .view3 .desc3c{display:block}
-.target3c:target ~ .view3 .hit3c{outline:2px solid #b11473;outline-offset:-2px}
-.target3c:target ~ .view3 .tab3c{background:#a6166a;border-color:#a6166a;color:white}
-.target3d:target ~ .view3 .desc3d{display:block}
-.target3d:target ~ .view3 .hit3d{outline:2px solid #b11473;outline-offset:-2px}
-.target3d:target ~ .view3 .tab3d{background:#a6166a;border-color:#a6166a;color:white}
-.target3e:target ~ .view3 .desc3e{display:block}
-.target3e:target ~ .view3 .hit3e{outline:2px solid #b11473;outline-offset:-2px}
-.target3e:target ~ .view3 .tab3e{background:#a6166a;border-color:#a6166a;color:white}
-.target3f:target ~ .view3 .desc3f{display:block}
-.target3f:target ~ .view3 .hit3f{outline:2px solid #b11473;outline-offset:-2px}
-.target3f:target ~ .view3 .tab3f{background:#a6166a;border-color:#a6166a;color:white}
-.group4:target ~ .view4{display:block}
-.group4:target ~ nav .n4{background:#17243d;color:white;border-color:#c51b8a}
-.group4:target ~ nav .n4 b{color:#ffc9e7}
-.target4a:target ~ .view4 .desc4a{display:block}
-.target4a:target ~ .view4 .hit4a{outline:2px solid #b11473;outline-offset:-2px}
-.target4a:target ~ .view4 .tab4a{background:#a6166a;border-color:#a6166a;color:white}
-.target4b:target ~ .view4 .desc4b{display:block}
-.target4b:target ~ .view4 .hit4b{outline:2px solid #b11473;outline-offset:-2px}
-.target4b:target ~ .view4 .tab4b{background:#a6166a;border-color:#a6166a;color:white}
-.target4c:target ~ .view4 .desc4c{display:block}
-.target4c:target ~ .view4 .hit4c{outline:2px solid #b11473;outline-offset:-2px}
-.target4c:target ~ .view4 .tab4c{background:#a6166a;border-color:#a6166a;color:white}
-.target4d:target ~ .view4 .desc4d{display:block}
-.target4d:target ~ .view4 .hit4d{outline:2px solid #b11473;outline-offset:-2px}
-.target4d:target ~ .view4 .tab4d{background:#a6166a;border-color:#a6166a;color:white}
-.target4e:target ~ .view4 .desc4e{display:block}
-.target4e:target ~ .view4 .hit4e{outline:2px solid #b11473;outline-offset:-2px}
-.target4e:target ~ .view4 .tab4e{background:#a6166a;border-color:#a6166a;color:white}
-.target4f:target ~ .view4 .desc4f{display:block}
-.target4f:target ~ .view4 .hit4f{outline:2px solid #b11473;outline-offset:-2px}
-.target4f:target ~ .view4 .tab4f{background:#a6166a;border-color:#a6166a;color:white}
-.group5:target ~ .view5{display:block}
-.group5:target ~ nav .n5{background:#17243d;color:white;border-color:#c51b8a}
-.group5:target ~ nav .n5 b{color:#ffc9e7}
-.target5a:target ~ .view5 .desc5a{display:block}
-.target5a:target ~ .view5 .hit5a{outline:2px solid #b11473;outline-offset:-2px}
-.target5a:target ~ .view5 .tab5a{background:#a6166a;border-color:#a6166a;color:white}
-.target5b:target ~ .view5 .desc5b{display:block}
-.target5b:target ~ .view5 .hit5b{outline:2px solid #b11473;outline-offset:-2px}
-.target5b:target ~ .view5 .tab5b{background:#a6166a;border-color:#a6166a;color:white}
-.target5c:target ~ .view5 .desc5c{display:block}
-.target5c:target ~ .view5 .hit5c{outline:2px solid #b11473;outline-offset:-2px}
-.target5c:target ~ .view5 .tab5c{background:#a6166a;border-color:#a6166a;color:white}
-.target5d:target ~ .view5 .desc5d{display:block}
-.target5d:target ~ .view5 .hit5d{outline:2px solid #b11473;outline-offset:-2px}
-.target5d:target ~ .view5 .tab5d{background:#a6166a;border-color:#a6166a;color:white}
-.target5e:target ~ .view5 .desc5e{display:block}
-.target5e:target ~ .view5 .hit5e{outline:2px solid #b11473;outline-offset:-2px}
-.target5e:target ~ .view5 .tab5e{background:#a6166a;border-color:#a6166a;color:white}
-.target5f:target ~ .view5 .desc5f{display:block}
-.target5f:target ~ .view5 .hit5f{outline:2px solid #b11473;outline-offset:-2px}
-.target5f:target ~ .view5 .tab5f{background:#a6166a;border-color:#a6166a;color:white}
-.group6:target ~ .view6{display:block}
-.group6:target ~ nav .n6{background:#17243d;color:white;border-color:#c51b8a}
-.group6:target ~ nav .n6 b{color:#ffc9e7}
-.target6a:target ~ .view6 .desc6a{display:block}
-.target6a:target ~ .view6 .hit6a{outline:2px solid #b11473;outline-offset:-2px}
-.target6a:target ~ .view6 .tab6a{background:#a6166a;border-color:#a6166a;color:white}
-.target6b:target ~ .view6 .desc6b{display:block}
-.target6b:target ~ .view6 .hit6b{outline:2px solid #b11473;outline-offset:-2px}
-.target6b:target ~ .view6 .tab6b{background:#a6166a;border-color:#a6166a;color:white}
-.target6c:target ~ .view6 .desc6c{display:block}
-.target6c:target ~ .view6 .hit6c{outline:2px solid #b11473;outline-offset:-2px}
-.target6c:target ~ .view6 .tab6c{background:#a6166a;border-color:#a6166a;color:white}
-.target6d:target ~ .view6 .desc6d{display:block}
-.target6d:target ~ .view6 .hit6d{outline:2px solid #b11473;outline-offset:-2px}
-.target6d:target ~ .view6 .tab6d{background:#a6166a;border-color:#a6166a;color:white}
-.target6e:target ~ .view6 .desc6e{display:block}
-.target6e:target ~ .view6 .hit6e{outline:2px solid #b11473;outline-offset:-2px}
-.target6e:target ~ .view6 .tab6e{background:#a6166a;border-color:#a6166a;color:white}
-.target6f:target ~ .view6 .desc6f{display:block}
-.target6f:target ~ .view6 .hit6f{outline:2px solid #b11473;outline-offset:-2px}
-.target6f:target ~ .view6 .tab6f{background:#a6166a;border-color:#a6166a;color:white}
-</style><link rel="icon" href="data:,"></head><body><main>
-<header><strong>BRIGHT<span>–Flash</span>　/　六张主图　V4.2</strong><div class="linkline"><a href="#all-top">六图总览</a><a href="focus.html"><b>Figure 3–5 联读</b></a></div></header>
-<span style="position:absolute;top:0" id="all-top"></span>
-<span id="fig1" class="anchor group1"></span>
-<span class="anchor group1 target1a" id="fig1/1a"></span>
-<span class="anchor group1 target1b" id="fig1/1b"></span>
-<span class="anchor group1 target1c" id="fig1/1c"></span>
-<span class="anchor group1 target1d" id="fig1/1d"></span>
-<span class="anchor group1 target1e" id="fig1/1e"></span>
-<span class="anchor group1 target1f" id="fig1/1f"></span>
-<span id="fig2" class="anchor group2"></span>
-<span class="anchor group2 target2a" id="fig2/2a"></span>
-<span class="anchor group2 target2b" id="fig2/2b"></span>
-<span class="anchor group2 target2c" id="fig2/2c"></span>
-<span class="anchor group2 target2d" id="fig2/2d"></span>
-<span class="anchor group2 target2e" id="fig2/2e"></span>
-<span class="anchor group2 target2f" id="fig2/2f"></span>
-<span class="anchor group2 target2g" id="fig2/2g"></span>
-<span id="fig3" class="anchor group3"></span>
-<span class="anchor group3 target3a" id="fig3/3a"></span>
-<span class="anchor group3 target3b" id="fig3/3b"></span>
-<span class="anchor group3 target3c" id="fig3/3c"></span>
-<span class="anchor group3 target3d" id="fig3/3d"></span>
-<span class="anchor group3 target3e" id="fig3/3e"></span>
-<span class="anchor group3 target3f" id="fig3/3f"></span>
-<span id="fig4" class="anchor group4"></span>
-<span class="anchor group4 target4a" id="fig4/4a"></span>
-<span class="anchor group4 target4b" id="fig4/4b"></span>
-<span class="anchor group4 target4c" id="fig4/4c"></span>
-<span class="anchor group4 target4d" id="fig4/4d"></span>
-<span class="anchor group4 target4e" id="fig4/4e"></span>
-<span class="anchor group4 target4f" id="fig4/4f"></span>
-<span id="fig5" class="anchor group5"></span>
-<span class="anchor group5 target5a" id="fig5/5a"></span>
-<span class="anchor group5 target5b" id="fig5/5b"></span>
-<span class="anchor group5 target5c" id="fig5/5c"></span>
-<span class="anchor group5 target5d" id="fig5/5d"></span>
-<span class="anchor group5 target5e" id="fig5/5e"></span>
-<span class="anchor group5 target5f" id="fig5/5f"></span>
-<span id="fig6" class="anchor group6"></span>
-<span class="anchor group6 target6a" id="fig6/6a"></span>
-<span class="anchor group6 target6b" id="fig6/6b"></span>
-<span class="anchor group6 target6c" id="fig6/6c"></span>
-<span class="anchor group6 target6d" id="fig6/6d"></span>
-<span class="anchor group6 target6e" id="fig6/6e"></span>
-<span class="anchor group6 target6f" id="fig6/6f"></span>
-<nav aria-label="六张主图"><a class="figure-link n1" href="#fig1"><b>01</b>方案</a><a class="figure-link n2" href="#fig2"><b>02</b>能力</a><a class="figure-link n3" href="#fig3"><b>03</b>效率</a><a class="figure-link n4" href="#fig4"><b>04</b>组织信息</a><a class="figure-link n5" href="#fig5"><b>05</b>资源预算</a><a class="figure-link n6" href="#fig6"><b>06</b>Agent 交付</a></nav><div class="quick" aria-label="按任务跳转"><strong>双任务对照</strong><span>Cancer detection <i>·</i> Molecular subtyping</span><div><a href="#fig2/2e">2e 迁移</a><a href="#fig3/3f">3f 速度与质量</a><a href="#fig4/4f">4f 局灶风险</a><a href="#fig5/5b">5b 少读损失</a><a href="#fig5/5d">5d 等质量</a><a class="agentLink" href="#fig6/6a">6a AI Agent →</a></div></div>
-
-<div id="all"><a href="#fig1"><img width="1385" height="1136" style="height:auto" src="Fig1_Cross_scale.png" alt="高倍监督，低倍推理"><strong><b>Fig. 1</b>　高倍监督，低倍推理</strong><small>训练阶段如何引入高倍率信号，让推理只使用 5×？</small></a>
-<a href="#fig2"><img width="1386" height="1135" style="height:auto" src="Fig2_Capabilities.png" alt="低倍率表征的综合能力"><strong><b>Fig. 2</b>　低倍率表征的综合能力</strong><small>低倍表征能分辨哪些组织学亚型、支持哪些分子预测，又能怎样迁移？</small></a>
-<a href="#fig3"><img width="1385" height="1136" style="height:auto" src="Fig3_Efficiency.png" alt="全量推理的效率与质量"><strong><b>Fig. 3</b>　全量推理的效率与质量</strong><small>提取耗时与轻量模型接近时，Flash 的区分度和资源开销如何？</small></a>
-<a href="#fig4"><img width="1385" height="1136" style="height:auto" src="Fig4_Cox_and_spatial_evidence.png" alt="低倍率保留的信息与失效边界"><strong><b>Fig. 4</b>　低倍率保留的信息与失效边界</strong><small>引入高倍风险分数后，5× 是否仍有信息？哪些区域和外围组织值得检验？</small></a>
-<a href="#fig5"><img width="1390" height="1132" style="height:auto" src="Fig5_Budgets_and_devices.png" alt="读取预算与设备可行性"><strong><b>Fig. 5</b>　读取预算与设备可行性</strong><small>在同样的时间或质量要求下，哪些模型和硬件配置能达标？</small></a>
-<a href="#fig6"><img width="1385" height="1136" style="height:auto" src="Fig6_Prospective_workflow.png" alt="从 Flash 预测到 Agent 研究草稿"><strong><b>Fig. 6</b>　从 Flash 预测到 Agent 研究草稿</strong><small>在实验室新病例中，Flash 节省的时间能有多少传到 Agent 草稿核验完成？</small></a></div>
-<article class="view1">
- <div class="intro"><h1><b>Figure 1</b>　高倍监督，低倍推理</h1><p class="fine">训练阶段如何引入高倍率信号，让推理只使用 5×？</p></div>
- <div class="tools"><div class="tabs"><a href="#fig1">全图</a><a href="#fig1/1a" title="整片流程与开销" class="tab1a">1a</a><a href="#fig1/1b" title="同中心双倍率视野" class="tab1b">1b</a><a href="#fig1/1c" title="三类模型对照" class="tab1c">1c</a><a href="#fig1/1d" title="高倍教师与低倍学生" class="tab1d">1d</a><a href="#fig1/1e" title="冻结 5× 的单路径推理" class="tab1e">1e</a><a href="#fig1/1f" title="开发与验证队列" class="tab1f">1f</a></div><div class="detail"><a class="btn" target="_blank" rel="noopener" href="Fig1_Cross_scale.png">放大查看 ↗</a><a class="btn" href="Fig1_Cross_scale.png" download>下载原始 PNG</a></div></div>
- <div class="work"><div class="viewport"><div class="plate"><img width="1385" height="1136" src="Fig1_Cross_scale.png" alt="Figure 1　高倍监督，低倍推理"><a href="#fig1/1a" class="hit hit1a" style="left:0.00000000%;top:0.00000000%;width:100.00000000%;height:28.16901408%" aria-label="1a 整片流程与开销" title="1a 整片流程与开销"></a><a href="#fig1/1b" class="hit hit1b" style="left:0.00000000%;top:28.16901408%;width:40.64981949%;height:26.67253521%" aria-label="1b 同中心双倍率视野" title="1b 同中心双倍率视野"></a><a href="#fig1/1c" class="hit hit1c" style="left:40.64981949%;top:28.16901408%;width:59.35018051%;height:26.67253521%" aria-label="1c 三类模型对照" title="1c 三类模型对照"></a><a href="#fig1/1d" class="hit hit1d" style="left:0.00000000%;top:54.84154930%;width:100.00000000%;height:23.94366197%" aria-label="1d 高倍教师与低倍学生" title="1d 高倍教师与低倍学生"></a><a href="#fig1/1e" class="hit hit1e" style="left:0.00000000%;top:78.78521127%;width:41.01083032%;height:21.21478873%" aria-label="1e 冻结 5× 的单路径推理" title="1e 冻结 5× 的单路径推理"></a><a href="#fig1/1f" class="hit hit1f" style="left:41.01083032%;top:78.78521127%;width:58.98916968%;height:21.21478873%" aria-label="1f 开发与验证队列" title="1f 开发与验证队列"></a></div></div>
- <aside><section class="description desc1a"><h2><b>1a</b>　整片流程与开销</h2><p>WSI → 组织候选 → 读取解码 → 编码 → MIL → 结构化结果。用三个小标记指出读盘、计算、特征保存。</p><strong>如何解读</strong><p>解释整片等待时间从哪里来，暂不报倍数。</p></section><section class="description desc1b"><h2><b>1b</b>　同中心双倍率视野</h2><p>同一物理中心并排展示 5× 大视野与 20× 细节，按实际 MPP、裁剪边长标尺。</p><strong>如何解读</strong><p>引出扩大视野与丢失局部细节的取舍。</p></section><section class="description desc1c"><h2><b>1c</b>　三类模型对照</h2><p>对照路径图。以 CHIEF、CTransPath 代表近耗时轻量模型，以 UNI2-h、BRIGHT 代表同倍率强模型，并保留同家族 20×。</p><strong>如何解读</strong><p>每个对照都有固定用途，后文不随胜负更换参照。</p></section><section class="description desc1d"><h2><b>1d</b>　高倍教师与低倍学生</h2><p>高倍 BRIGHT 教师在训练时向 5× 学生传递监督。对比模型参数量和同位置组织图块。</p><strong>如何解读</strong><p>14.6× 表示编码器参数量之比。图块拼图用于说明跨倍率监督，不能用来计算真实读取量或加速倍数。</p></section><section class="description desc1e"><h2><b>1e</b>　冻结 5× 的单路径推理</h2><p>冻结 Flash 的 5× 单路径，图块特征分流至 MIL、切片向量和生存任务。</p><strong>如何解读</strong><p>说明推理无需高倍输入。一次提取多任务复用适用于所有模型。</p></section><section class="description desc1f"><h2><b>1f</b>　开发与验证队列</h2><p>开发、内部测试、既有外部队列与锁定后连续入组。分开列患者和 WSI。</p><strong>如何解读</strong><p>区分既有探索性证据与后续验证。</p></section><strong>本图要点</strong><p>依次展示整片成本、三类对照、跨倍率蒸馏、冻结编码和病例来源。</p><div class="more">点击图中区域或子图编号查看实验说明。</div></aside></div></article>
-<article class="view2">
- <div class="intro"><h1><b>Figure 2</b>　低倍率表征的综合能力</h1><p class="fine">低倍表征能分辨哪些组织学亚型、支持哪些分子预测，又能怎样迁移？</p></div>
- <div class="tools"><div class="tabs"><a href="#fig2">全图</a><a href="#fig2/2a" title="组织学亚型与病理表型" class="tab2a">2a</a><a href="#fig2/2b" title="分子预测的任务广度" class="tab2b">2b</a><a href="#fig2/2c" title="治疗反应与阳性率" class="tab2c">2c</a><a href="#fig2/2d" title="患者级生存区分度" class="tab2d">2d</a><a href="#fig2/2e" title="更换 MIL 聚合器" class="tab2e">2e</a><a href="#fig2/2f" title="六类亚型少样本" class="tab2f">2f</a><a href="#fig2/2g" title="无训练切片检索" class="tab2g">2g</a></div><div class="detail"><a class="btn" target="_blank" rel="noopener" href="Fig2_Capabilities.png">放大查看 ↗</a><a class="btn" href="Fig2_Capabilities.png" download>下载原始 PNG</a></div></div>
- <div class="work"><div class="viewport"><div class="plate"><img width="1386" height="1135" src="Fig2_Capabilities.png" alt="Figure 2　低倍率表征的综合能力"><a href="#fig2/2a" class="hit hit2a" style="left:0.00000000%;top:0.00000000%;width:49.63924964%;height:32.95154185%" aria-label="2a 组织学亚型与病理表型" title="2a 组织学亚型与病理表型"></a><a href="#fig2/2b" class="hit hit2b" style="left:49.63924964%;top:0.00000000%;width:50.36075036%;height:32.95154185%" aria-label="2b 分子预测的任务广度" title="2b 分子预测的任务广度"></a><a href="#fig2/2c" class="hit hit2c" style="left:0.00000000%;top:36.29955947%;width:49.49494949%;height:19.91189427%" aria-label="2c 治疗反应与阳性率" title="2c 治疗反应与阳性率"></a><a href="#fig2/2d" class="hit hit2d" style="left:49.49494949%;top:36.29955947%;width:50.50505051%;height:19.91189427%" aria-label="2d 患者级生存区分度" title="2d 患者级生存区分度"></a><a href="#fig2/2e" class="hit hit2e" style="left:0.00000000%;top:56.21145374%;width:49.63924964%;height:23.34801762%" aria-label="2e 更换 MIL 聚合器" title="2e 更换 MIL 聚合器"></a><a href="#fig2/2f" class="hit hit2f" style="left:49.63924964%;top:56.21145374%;width:50.36075036%;height:23.34801762%" aria-label="2f 六类亚型少样本" title="2f 六类亚型少样本"></a><a href="#fig2/2g" class="hit hit2g" style="left:0.00000000%;top:79.55947137%;width:100.00000000%;height:20.44052863%" aria-label="2g 无训练切片检索" title="2g 无训练切片检索"></a></div></div>
- <aside><section class="description desc2a"><h2><b>2a</b>　组织学亚型与病理表型</h2><p>8 项组织学与表型，3 项有外部数据。按亚型三类、六类、诊断二类、十类、分级、TILs、N 分期、pTNM 成组展示。突出三类亚型的配对差。</p><strong>如何解读</strong><p>证明有区分细粒度形态的能力。保留分期两行和有效例数。</p></section><section class="description desc2b"><h2><b>2b</b>　分子预测的任务广度</h2><p>内部 10 项、外部 5 项分子预测。用对齐点图和一列相对差值，展示全组结果及 PR、ER 的细节。</p><strong>如何解读</strong><p>证明内部优势具有任务广度。外部对轻量模型和强模型的差异同时可见。</p></section><section class="description desc2c"><h2><b>2c</b>　治疗反应与阳性率</h2><p>总体、HR+、TNBC 三行，内外部 AP 叠加阳性率短线及阳性数。</p><strong>如何解读</strong><p>展示从分类到治疗反应预测的延伸。仅按归档标签解释，定稿前确认阳性语义和治疗前取材。</p></section><section class="description desc2d"><h2><b>2d</b>　患者级生存区分度</h2><p>患者级十折 C-index 均值 ± 折间标准差。C1 TNBC OS 0.748 ± 0.120，TCGA OS 0.672 ± 0.080，DFS 0.641 ± 0.095。</p><strong>如何解读</strong><p>给出时间结局的区分能力。两个 TCGA 终点共用 1,032 人，均属队列内验证。</p></section><section class="description desc2e"><h2><b>2e</b>　更换 MIL 聚合器</h2><p>以 Cancer detection（癌症检出）和 Molecular subtyping（分子分型） 检验冻结表征。左图用二分类 AUROC，右图用四类宏平均 OvR AUROC。在同一患者划分下比较 CLAM-SB 和 ABMIL。</p><strong>如何解读</strong><p>仅重训下游 MIL 任务头。比较同一任务内切换聚合器的配对变化。两幅图纵轴范围不同。</p></section><section class="description desc2f"><h2><b>2f</b>　六类亚型少样本</h2><p>亚型六分类，每类 1、2、4、8、16、32、64 位患者。全片均值向量经 L2 归一化后拟合逻辑回归，画 Macro F1 与重复抽样区间。</p><strong>如何解读</strong><p>待分析。检验少标注下的表征，不重训编码器。</p></section><section class="description desc2g"><h2><b>2g</b>　无训练切片检索</h2><p>组织学十分类，患者互斥的查询集与检索库。左侧展示前三近邻，右侧按编码器汇总 Macro mAP@10。</p><strong>如何解读</strong><p>待分析。用同一编码器内切片向量的余弦相似度，检验无检索头时的邻域结构。</p></section><strong>本图要点</strong><p>先看亚型与分子预测，再看治疗反应和生存。最后换 MIL 头、降低标注量并移除检索训练。</p><div class="more">点击图中区域或子图编号查看实验说明。</div></aside></div></article>
-<article class="view3">
- <div class="intro"><h1><b>Figure 3</b>　全量推理的效率与质量</h1><p class="fine">提取耗时与轻量模型接近时，Flash 的区分度和资源开销如何？</p></div>
- <div class="tools"><div class="tabs"><a href="#fig3">全图</a><a href="#fig3/3a" title="单块成本和峰值显存" class="tab3a">3a</a><a href="#fig3/3b" title="完整读取的图块量" class="tab3b">3b</a><a href="#fig3/3c" title="原片读入和特征存储" class="tab3c">3c</a><a href="#fig3/3d" title="全片耗时分解" class="tab3d">3d</a><a href="#fig3/3e" title="单片延迟与失败" class="tab3e">3e</a><a href="#fig3/3f" title="全量推理的质量与时间" class="tab3f">3f</a></div><div class="detail"><a class="btn" target="_blank" rel="noopener" href="Fig3_Efficiency.png">放大查看 ↗</a><a class="btn" href="Fig3_Efficiency.png" download>下载原始 PNG</a></div></div>
- <div class="work"><div class="viewport"><div class="plate"><img width="1385" height="1136" src="Fig3_Efficiency.png" alt="Figure 3　全量推理的效率与质量"><a href="#fig3/3a" class="hit hit3a" style="left:0.00000000%;top:0.00000000%;width:57.76173285%;height:25.96830986%" aria-label="3a 单块成本和峰值显存" title="3a 单块成本和峰值显存"></a><a href="#fig3/3b" class="hit hit3b" style="left:57.76173285%;top:0.00000000%;width:42.23826715%;height:25.96830986%" aria-label="3b 完整读取的图块量" title="3b 完整读取的图块量"></a><a href="#fig3/3c" class="hit hit3c" style="left:0.00000000%;top:25.96830986%;width:50.25270758%;height:24.91197183%" aria-label="3c 原片读入和特征存储" title="3c 原片读入和特征存储"></a><a href="#fig3/3d" class="hit hit3d" style="left:50.25270758%;top:25.96830986%;width:49.74729242%;height:24.91197183%" aria-label="3d 全片耗时分解" title="3d 全片耗时分解"></a><a href="#fig3/3e" class="hit hit3e" style="left:0.00000000%;top:50.88028169%;width:34.36823105%;height:49.11971831%" aria-label="3e 单片延迟与失败" title="3e 单片延迟与失败"></a><a href="#fig3/3f" class="hit hit3f" style="left:34.36823105%;top:50.88028169%;width:65.63176895%;height:49.11971831%" aria-label="3f 全量推理的质量与时间" title="3f 全量推理的质量与时间"></a></div></div>
- <aside><section class="description desc3a"><h2><b>3a</b>　单块成本和峰值显存</h2><p>参数、单块 GFLOPs 和批量 256 的峰值分配显存三列。Flash 为 86.6 M、46.3 GFLOPs、1.91 GB。</p><strong>如何解读</strong><p>现有编码器基准中，Flash 的峰值分配显存在这十个模型中最低。参数量和 FLOPs 则高于 CHIEF，三个维度分别展示。</p></section><section class="description desc3b"><h2><b>3b</b>　完整读取的图块量</h2><p>同片比较实际图块量，分候选与已编码。历史均值为 Flash 461.1、UNI2-h 5× 371.4、UNI2-h 20× 4,161.3 块/片。</p><strong>如何解读</strong><p>Flash 在同倍率对照中处理更多图块，仍有更短提取均时。保留裁剪和入选规则，待补按组织量分层的逐片分布。</p></section><section class="description desc3c"><h2><b>3c</b>　原片读入和特征存储</h2><p>原片实际读取字节与每片特征文件大小两列。统一数据类型、写盘格式和压缩设置。</p><strong>如何解读</strong><p>待实测。只报告数据移动和特征存储节省。原始 WSI 文件大小不变。</p></section><section class="description desc3d"><h2><b>3d</b>　全片耗时分解</h2><p>读取、传输、前向、写盘分阶段。Flash 与 UNI2-h 5× 的前向分别为 0.243 和 1.260 秒/片，I/O 与传输为 1.677 和 1.718 秒。</p><strong>如何解读</strong><p>已有提取分解。Flash 约 87.7% 的历史总耗时落在 I/O 与传输，直接提出图 5 减少真实读取的动机。BRIGHT 仅列总时。</p></section><section class="description desc3e"><h2><b>3e</b>　单片延迟与失败</h2><p>全量单片延迟。历史提取以均值、P50、P90 呈现。补测时按组织量展示原片至结构化预测的 P50、P95 与失败数。</p><strong>如何解读</strong><p>区分旧提取计时和新预测计时。统一缓存状态、工作负载和设备。</p></section><section class="description desc3f"><h2><b>3f</b>　全量推理的质量与时间</h2><p>同批、同设备、全量读片下比较 Cancer detection（癌症检出）和 Molecular subtyping（分子分型）。上方画 AUROC 对预测 P95，下方按轻量 5×、强 5×、20× 三组展示 Flash 减参照的配对差。</p><strong>如何解读</strong><p>二分类与四分类分别读轴。正式双倍率比较仅取两侧都有数据的模型家族，Flash 只画一次。统一计时后再配对，不可把历史速度与当前 AUROC 拼作实测点。</p></section><strong>本图要点</strong><p>单块计算与显存、图块数和读写量解释成本。分阶段提取计时之后，再看完整预测的等待时间与质量。</p><div class="more">点击图中区域或子图编号查看实验说明。</div></aside></div></article>
-<article class="view4">
- <div class="intro"><h1><b>Figure 4</b>　低倍率保留的信息与失效边界</h1><p class="fine">引入高倍风险分数后，5× 是否仍有信息？哪些区域和外围组织值得检验？</p></div>
- <div class="tools"><div class="tabs"><a href="#fig4">全图</a><a href="#fig4/4a" title="5× 与 20× 联合 Cox" class="tab4a">4a</a><a href="#fig4/4b" title="同片注意力配准" class="tab4b">4b</a><a href="#fig4/4c" title="高倍关注区域捕获" class="tab4c">4c</a><a href="#fig4/4d" title="区域删除" class="tab4d">4d</a><a href="#fig4/4e" title="外围上下文干预" class="tab4e">4e</a><a href="#fig4/4f" title="局灶性与跨倍率损失" class="tab4f">4f</a></div><div class="detail"><a class="btn" target="_blank" rel="noopener" href="Fig4_Cox_and_spatial_evidence.png">放大查看 ↗</a><a class="btn" href="Fig4_Cox_and_spatial_evidence.png" download>下载原始 PNG</a></div></div>
- <div class="work"><div class="viewport"><div class="plate"><img width="1385" height="1136" src="Fig4_Cox_and_spatial_evidence.png" alt="Figure 4　低倍率保留的信息与失效边界"><a href="#fig4/4a" class="hit hit4a" style="left:0.00000000%;top:0.00000000%;width:100.00000000%;height:24.91197183%" aria-label="4a 5× 与 20× 联合 Cox" title="4a 5× 与 20× 联合 Cox"></a><a href="#fig4/4b" class="hit hit4b" style="left:0.00000000%;top:24.91197183%;width:100.00000000%;height:26.32042254%" aria-label="4b 同片注意力配准" title="4b 同片注意力配准"></a><a href="#fig4/4c" class="hit hit4c" style="left:0.00000000%;top:51.23239437%;width:49.74729242%;height:25.35211268%" aria-label="4c 高倍关注区域捕获" title="4c 高倍关注区域捕获"></a><a href="#fig4/4d" class="hit hit4d" style="left:49.74729242%;top:51.23239437%;width:50.25270758%;height:25.35211268%" aria-label="4d 区域删除" title="4d 区域删除"></a><a href="#fig4/4e" class="hit hit4e" style="left:0.00000000%;top:76.58450704%;width:47.87003610%;height:23.41549296%" aria-label="4e 外围上下文干预" title="4e 外围上下文干预"></a><a href="#fig4/4f" class="hit hit4f" style="left:47.87003610%;top:76.58450704%;width:52.12996390%;height:23.41549296%" aria-label="4f 局灶性与跨倍率损失" title="4f 局灶性与跨倍率损失"></a></div></div>
- <aside><section class="description desc4a"><h2><b>4a</b>　5× 与 20× 联合 Cox</h2><p>患者级联合 Cox 森林图。三行终点并排显示 5× 与 20× 风险分数的调整后 HR 和 95% 区间。</p><strong>如何解读</strong><p>已有结果。在同一模型中控制 20× 风险和临床变量后，5× 风险仍与结局相关。由此提出低倍可能提供互补信号的假设。</p></section><section class="description desc4b"><h2><b>4b</b>　同片注意力配准</h2><p>两例四列，依次为 H&amp;E、UNI2-h 20×、Flash 5×、UNI2-h 5×。按预定的中等捕获和低捕获分位选例。</p><strong>如何解读</strong><p>待配准。统一物理坐标、方向与色标。让读者看见空间重叠，也能看见局灶偏离。</p></section><section class="description desc4c"><h2><b>4c</b>　高倍关注区域捕获</h2><p>依低倍注意力密度排序，累计共同组织面积前 5%、10%、20% 覆盖的高倍归一化注意力。</p><strong>如何解读</strong><p>待算。以 10% 为主对比，给同片 Flash 与 UNI2-h 5× 差值，加入随机和高倍自身参照。</p></section><section class="description desc4d"><h2><b>4d</b>　区域删除</h2><p>按不同低倍排序删除等量完整高倍块，用固定的高倍头重算。与低分删除及随机删除比较。</p><strong>如何解读</strong><p>待推理。检验原胜出类与次高类的固定 logit 间隔下降量。重叠区域是否影响高倍预测由此判断。</p></section><section class="description desc4e"><h2><b>4e</b>　外围上下文干预</h2><p>保留中心像素，替换外围组织，加入原样重建和同倍率 UNI2-h 对照。并列展示预测变化和真类损失变化。</p><strong>如何解读</strong><p>待干预。只有扰动效应超出操作对照且真类损失增大，才支持原外围对任务有帮助。只有输出改变时限于上下文敏感性。</p></section><section class="description desc4f"><h2><b>4f</b>　局灶性与跨倍率损失</h2><p>在 Cancer detection（癌症检出）和 Molecular subtyping（分子分型） 中，以高倍注意力覆盖一半权重所需的最小组织面积比例 A50 为横轴。纵轴为同片全量低倍减全量高倍的真类对数损失。</p><strong>如何解读</strong><p>横轴越小，注意力越集中。比较 Flash 和常规低倍模型在集中病例上的信息损失。注意力集中程度本身不能替代病理标注。</p></section><strong>本图要点</strong><p>联合 Cox 提出低倍信息可能互补的假设。空间捕获与删除检验同片区域，外围干预与 A50 分析检验依赖和风险。</p><div class="more">点击图中区域或子图编号查看实验说明。</div></aside></div></article>
-<article class="view5">
- <div class="intro"><h1><b>Figure 5</b>　读取预算与设备可行性</h1><p class="fine">在同样的时间或质量要求下，哪些模型和硬件配置能达标？</p></div>
- <div class="tools"><div class="tabs"><a href="#fig5">全图</a><a href="#fig5/5a" title="读取前嵌套选点" class="tab5a">5a</a><a href="#fig5/5b" title="少读产生的新增损失" class="tab5b">5b</a><a href="#fig5/5c" title="等时间下的质量与完成率" class="tab5c">5c</a><a href="#fig5/5d" title="等质量下的最短时间" class="tab5d">5d</a><a href="#fig5/5e" title="跨设备可运行范围" class="tab5e">5e</a><a href="#fig5/5f" title="连续负载稳定性" class="tab5f">5f</a></div><div class="detail"><a class="btn" target="_blank" rel="noopener" href="Fig5_Budgets_and_devices.png">放大查看 ↗</a><a class="btn" href="Fig5_Budgets_and_devices.png" download>下载原始 PNG</a></div></div>
- <div class="work"><div class="viewport"><div class="plate"><img width="1390" height="1132" src="Fig5_Budgets_and_devices.png" alt="Figure 5　读取预算与设备可行性"><a href="#fig5/5a" class="hit hit5a" style="left:0.00000000%;top:0.00000000%;width:48.92086331%;height:23.76325088%" aria-label="5a 读取前嵌套选点" title="5a 读取前嵌套选点"></a><a href="#fig5/5b" class="hit hit5b" style="left:48.92086331%;top:0.00000000%;width:51.07913669%;height:23.76325088%" aria-label="5b 少读产生的新增损失" title="5b 少读产生的新增损失"></a><a href="#fig5/5c" class="hit hit5c" style="left:0.00000000%;top:23.76325088%;width:100.00000000%;height:31.62544170%" aria-label="5c 等时间下的质量与完成率" title="5c 等时间下的质量与完成率"></a><a href="#fig5/5d" class="hit hit5d" style="left:0.00000000%;top:55.38869258%;width:37.26618705%;height:23.76325088%" aria-label="5d 等质量下的最短时间" title="5d 等质量下的最短时间"></a><a href="#fig5/5e" class="hit hit5e" style="left:37.26618705%;top:55.38869258%;width:62.73381295%;height:23.76325088%" aria-label="5e 跨设备可运行范围" title="5e 跨设备可运行范围"></a><a href="#fig5/5f" class="hit hit5f" style="left:0.00000000%;top:79.15194346%;width:100.00000000%;height:20.84805654%" aria-label="5f 连续负载稳定性" title="5f 连续负载稳定性"></a></div></div>
- <aside><section class="description desc5a"><h2><b>5a</b>　读取前嵌套选点</h2><p>在真实图块读取前，仅按候选物理坐标生成嵌套、空间分层的顺序。展示 10%、30%、100% 和同数随机。</p><strong>如何解读</strong><p>待整理坐标。报告候选块比例及实际覆盖面积。4c 是读完后选面积，5a 是读之前选位置，禁止用高倍注意力选块。</p></section><section class="description desc5b"><h2><b>5b</b>　少读产生的新增损失</h2><p>在 Cancer detection（癌症检出）和 Molecular subtyping（分子分型） 中分别绘制不同读取比例下的新增真类对数损失。固定同一模型与任务头，以部分读取减全量读取。按高倍 A50 分层。</p><strong>如何解读</strong><p>预算为 5%、10%、20%、30%、50%、75%、100%。分层与随机方案各重复 20 次。100% 处差值归零。特征回放不提供读盘加速证据。</p></section><section class="description desc5c"><h2><b>5c</b>　等时间下的质量与完成率</h2><p>截止时间相同，左图展示两任务 AUROC 的等权均值，右图展示按时完成比例。比较全量 Flash 和各自调优的 Flash、CHIEF、UNI2-h、BRIGHT 20×。</p><strong>如何解读</strong><p>开发集选取预算再锁定，测试集按时率以全部病例为分母。两项任务各自的 AUROC 和可评估病例数另存。不能只在按时完成的子集上计算性能。</p></section><section class="description desc5d"><h2><b>5d</b>　等质量下的最短时间</h2><p>分别为 Cancer detection（癌症检出）和 Molecular subtyping（分子分型） 设置质量下限。图中示例 AUROC 下限依次为 0.98、0.85，同时要求灵敏度至少 0.80。比较达标的最短预测 P95。</p><strong>如何解读</strong><p>癌症检出按阳性类灵敏度，四类分子分型按宏平均召回率。示例门槛只用于排版。正式门槛在开发阶段预设并锁定，未达标记为不可达。</p></section><section class="description desc5e"><h2><b>5e</b>　跨设备可运行范围</h2><p>至少两档实体 GPU。报告固定和各自调优的批量、可运行范围、峰值显存、相对参考设备输出漂移。</p><strong>如何解读</strong><p>待实测。把 3a 低峰值显存的观察转化为能否在小显存设备上稳定运行的检验。区分未测、显存不足与模拟限额。</p></section><section class="description desc5f"><h2><b>5f</b>　连续负载稳定性</h2><p>30–60 分钟连续负载，展示有效 WSI/小时、P95 漂移、失败与重试。</p><strong>如何解读</strong><p>待实测。报告长期有效吞吐。预先定义进入后续时间队列的配置和失败处理规则。</p></section><strong>本图要点</strong><p>先按位置选块并回放损失。5c 固定截止时间，5d 固定质量阈值。5e、5f 比较跨设备资源和连续运行稳定性。</p><div class="more">点击图中区域或子图编号查看实验说明。</div></aside></div></article>
-<article class="view6">
- <div class="intro"><h1><b>Figure 6</b>　从 Flash 预测到 Agent 研究草稿</h1><p class="fine">在实验室新病例中，Flash 节省的时间能有多少传到 Agent 草稿核验完成？</p></div>
- <div class="tools"><div class="tabs"><a href="#fig6">全图</a><a href="#fig6/6a" title="前瞻队列与 AI Agent 工作流" class="tab6a">6a</a><a href="#fig6/6b" title="新病例预测与校准" class="tab6b">6b</a><a href="#fig6/6c" title="整例结构化结果" class="tab6c">6c</a><a href="#fig6/6d" title="端到端分段计时" class="tab6d">6d</a><a href="#fig6/6e" title="相同 JSON 重放" class="tab6e">6e</a><a href="#fig6/6f" title="按时且字段通过" class="tab6f">6f</a></div><div class="detail"><a class="btn" target="_blank" rel="noopener" href="Fig6_Prospective_workflow.png">放大查看 ↗</a><a class="btn" href="Fig6_Prospective_workflow.png" download>下载原始 PNG</a></div></div>
- <div class="work"><div class="viewport"><div class="plate"><img width="1385" height="1136" src="Fig6_Prospective_workflow.png" alt="Figure 6　从 Flash 预测到 Agent 研究草稿"><a href="#fig6/6a" class="hit hit6a" style="left:0.00000000%;top:0.00000000%;width:100.00000000%;height:19.80633803%" aria-label="6a 前瞻队列与 AI Agent 工作流" title="6a 前瞻队列与 AI Agent 工作流"></a><a href="#fig6/6b" class="hit hit6b" style="left:0.00000000%;top:19.80633803%;width:55.66787004%;height:31.33802817%" aria-label="6b 新病例预测与校准" title="6b 新病例预测与校准"></a><a href="#fig6/6c" class="hit hit6c" style="left:55.66787004%;top:19.80633803%;width:44.33212996%;height:31.33802817%" aria-label="6c 整例结构化结果" title="6c 整例结构化结果"></a><a href="#fig6/6d" class="hit hit6d" style="left:0.00000000%;top:51.14436620%;width:100.00000000%;height:23.41549296%" aria-label="6d 端到端分段计时" title="6d 端到端分段计时"></a><a href="#fig6/6e" class="hit hit6e" style="left:0.00000000%;top:74.55985915%;width:42.74368231%;height:25.44014085%" aria-label="6e 相同 JSON 重放" title="6e 相同 JSON 重放"></a><a href="#fig6/6f" class="hit hit6f" style="left:42.74368231%;top:74.55985915%;width:57.25631769%;height:25.44014085%" aria-label="6f 按时且字段通过" title="6f 按时且字段通过"></a></div></div>
- <aside><section class="description desc6a"><h2><b>6a</b>　前瞻队列与 AI Agent 工作流</h2><p>锁定配置 → 连续入组 → Flash 预测与 JSON 存档 → AI Agent → 研究草稿 → 字段核验。Agent 读取结构化预测，按固定模板生成研究草稿。</p><strong>如何解读</strong><p>实验室时间队列先留存预测与草稿，再关联后到真值。真值不进入 Agent 输入。预测可靠性见 6b，自动核验与及时交付见 6f。</p></section><section class="description desc6b"><h2><b>6b</b>　新病例预测与校准</h2><p>三行依次为 Cancer detection、Molecular subtyping 和 pCR。比较锁定方案相对 BRIGHT 20× 及全量 Flash 的 AUROC 差，并列灵敏度和 Brier 分数。</p><strong>如何解读</strong><p>只有获得独立真值且标签适用的病例可用于评分。预先固定阈值、阳性类别及多分类指标口径，按任务报告例数。预测准确性与草稿字段一致性分别评价。</p></section><section class="description desc6c"><h2><b>6c</b>　整例结构化结果</h2><p>从原片可访问到整例所需字段齐备，按病例画累计完成曲线。</p><strong>如何解读</strong><p>待实测。多片按病例汇总，失败保留在分母。与 3e 的单片技术计时分开。</p></section><section class="description desc6d"><h2><b>6d</b>　端到端分段计时</h2><p>固定下游工具，两条配对时间线分别标记 JSON 就绪、首 token、末 token、字段核验完成。</p><strong>如何解读</strong><p>待实测。给各阶段 P50、P95 与逐例配对时间差。判断视觉端节省有多少传递到草稿。</p></section><section class="description desc6e"><h2><b>6e</b>　相同 JSON 重放</h2><p>固定同一 JSON、语言模型、提示模板和解码参数重复回放。</p><strong>如何解读</strong><p>待实测。估计生成波动，避免把更早进入文本环节写成语言模型解码加速。</p></section><section class="description desc6f"><h2><b>6f</b>　按时且字段通过</h2><p>规定时间内完成且字段核验通过的草稿数 / 全部入组病例数。列超时、遗漏、冲突、新增内容及技术失败。</p><strong>如何解读</strong><p>待实测。联合阅读 6b 的预测质量和 6f 的字段保真。没有医生复核时，结论限于实验室研究草稿。</p></section><strong>本图要点</strong><p>在时间队列中先锁定方案，Flash 只负责病理预测，Agent 把结构化结果写入草稿。分别核验预测质量、交付时间和草稿内容。</p><div class="more">点击图中区域或子图编号查看实验说明。</div></aside></div></article>
-<footer>本图集用于展示研究设计。图中数值、曲线与组织图像仅供排版参考。</footer></main></body></html>
+.work > div,.aside{min-width:0}
+#viewport{max-width:100%}
+#modalImage .crop{display:block}
+dialog .flex{flex-wrap:wrap}
+@media(max-width:930px){.work{grid-template-columns:minmax(0,1fr)}#viewport{max-height:82vh}}
+@media(max-width:520px){.logo{gap:7px}.logo small{padding-left:8px}.top .links{justify-content:flex-start}.plain{font-size:12px}dialog{padding:14px}}
+</style>
+<link rel="icon" href="data:,">
+<body>
+<header><div class="wrap">
+<div class="top row"><a href="#all" class="logo"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32"><g fill="#184c70"><rect x="1" y="2" width="8" height="8" rx="1.5"/><rect x="11.5" y="2" width="8" height="8" rx="1.5" opacity=".65"/><rect x="1" y="12.5" width="8" height="8" rx="1.5" opacity=".65"/><rect x="1" y="23" width="8" height="8" rx="1.5" opacity=".35"/><rect x="22" y="2" width="8" height="8" rx="1.5" opacity=".35"/></g><rect x="11.5" y="12.5" width="18.5" height="18.5" rx="3" fill="#be197f"/><path d="M22 14l-7 9h5l-1 6 7-10h-5z" fill="white"/></svg><strong>BRIGHT-<span>Flash</span></strong><small>Figure Atlas　V4.3</small></a>
+<div class="links flex"><a href="#focus" id="focusLink">图 3–5 联读</a><a href="panels.csv" download>子图清单 ↓</a></div></div>
+<nav id="nav" aria-label="主图"><a href="#all">六图总览</a></nav></div></header>
+<main class="wrap">
+<section id="overview"><div class="intro row"><div><div class="kicker">Breast histopathology　 /　 5× encoding</div>
+<h1>高倍监督，低倍推理</h1><p>从冻结表征到病例交付，追踪 BRIGHT-Flash 保留了哪些信息，又节省了多少时间。</p></div>
+<div class="side"><span class="soft">6 张主图　·　37 张子图</span><a class="btn" href="#fig1/1a">从图 1 阅读　→</a></div></div>
+<div class="grid" id="gallery"></div>
+<noscript><div class="grid"><a class="card" href="Fig1_Cross_magnification.png"><img src="Fig1_Cross_magnification.png" alt="高倍监督与 5× 推理"><div class="caption">Figure 1　高倍监督与 5× 推理</div></a><a class="card" href="Fig2_Frozen_transfer.png"><img src="Fig2_Frozen_transfer.png" alt="冻结表征的任务覆盖与迁移"><div class="caption">Figure 2　冻结表征的任务覆盖与迁移</div></a><a class="card" href="Fig3_Full_coverage.png"><img src="Fig3_Full_coverage.png" alt="全量读片的成本与任务表现"><div class="caption">Figure 3　全量读片的成本与任务表现</div></a><a class="card" href="Fig4_Representation.png"><img src="Fig4_Representation.png" alt="跨倍率信息保留与局部差异"><div class="caption">Figure 4　跨倍率信息保留与局部差异</div></a><a class="card" href="Fig5_Reading_budget.png"><img src="Fig5_Reading_budget.png" alt="读取预算与硬件适用范围"><div class="caption">Figure 5　读取预算与硬件适用范围</div></a><a class="card" href="Fig6_Laboratory_workflow.png"><img src="Fig6_Laboratory_workflow.png" alt="从新病例到核验后的研究草稿"><div class="caption">Figure 6　从新病例到核验后的研究草稿</div></a></div></noscript></section>
+<section hidden id="compare"><div class="intro"><div class="kicker">Figures 03 — 05</div><h1>从处理成本到信息保留，再到读取预算</h1><p>先看完整切片的成本，再追踪低倍率保留的组织关系，最后改变读取比例。点击图片或下方编号进入对应实验。</p></div><div class="grid comparison" id="comparison"></div></section>
+<section id="detail" hidden>
+<div class="toolbar row"><h1><b id="num"></b><span id="bigTitle"></span></h1><div class="flex">
+<button id="fit">适应宽度</button><button id="zoom">原始尺寸</button><a class="btn" id="download" download>原图 ↓</a><button id="print">打印</button></div></div>
+<div class="work"><div><div id="viewport"><div class="paper" id="paper"><img id="base" alt=""></div></div><div class="next"><b>承上启下</b><span id="transition"></span><a id="next"></a></div></div>
+<section class="aside" id="aside" aria-live="polite"><div class="tabs" id="tabs"></div>
+<h2 id="panelName"><span id="pid"></span><span id="pname"></span></h2><div class="stageTag" id="layer"></div>
+<button class="preview" id="preview" aria-label="放大当前子图"><span class="crop" id="crop"></span></button>
+<div class="hint row"><button class="link" id="enlarge">放大子图 ↗</button><span id="dims"></span></div>
+<h3>这一格回答什么</h3><p id="purpose"></p><h3>正式图的画法</h3><p id="how"></p>
+<h3>实验进度</h3><p id="progress"></p></section></div>
+</section>
+<footer class="foot row"><span>图稿仅供排版。图中数值、病例和走势均需用正式实验结果替换。</span><div class="flex"><a href="#all">回到总览 ↑</a></div></footer>
+</main>
+<dialog id="lightbox"><div class="row"><h2 id="lightTitle"></h2><div class="flex"><button id="back" class="plain">← 上一格</button><button id="forward" class="plain">下一格 →</button><button id="close" class="plain">关闭 ×</button></div></div><div id="modalImage"></div></dialog>
+<script>
+const figures = [{"n":1,"short":"跨倍率蒸馏","title":"高倍监督与 5× 推理","q":"高倍教师怎样参与训练，推理时又能省去哪一步？","bridge":"教师退出推理后，接下来检验一个冻结的 5× 编码器能支持哪些任务。","lead":"1c","w":1390,"h":1132,"src":"Fig1_Cross_magnification.png","panels":[{"id":"1a","title":"问题与开销","level":"设计","how":"沿 WSI 的处理顺序画出组织定位、读取解码、编码、特征写盘，用符号标出三处开销","goal":"让读者知道后文为什么要测真实读取和整片时间","status":"可绘","box":[0,0,786,300]},{"id":"1b","title":"视野与细节","level":"设计","how":"同中心 5× 大视野和 20× 细节，标实际边长、MPP 与物理尺度","goal":"把覆盖面积增加与局部细节减少放在同一张组织图里","status":"待配原图","box":[786,0,604,300]},{"id":"1c","title":"跨倍率训练","level":"设计","how":"放大训练流程，画高倍 BRIGHT 教师、对应低倍图块、跨倍率监督方向和学生更新范围","goal":"明确高倍信息如何参与学习，具体损失和特征层沿用实际训练配置","status":"可绘方法","box":[0,300,1390,365]},{"id":"1d","title":"冻结接口","level":"编码器","how":"整片的 N 个 5× 图块分批经过冻结 Flash，按坐标顺序堆叠为图块特征矩阵。分类归档为 N × 1,536，教师分支止于训练","goal":"定义论文的研究对象和可复用输出。后续任务从这份表征开始","status":"已有接口","box":[0,665,1390,223]},{"id":"1e","title":"三类对照","level":"设计","how":"三组参照并列。近耗时 CHIEF、CTransPath，同倍率 UNI2-h、BRIGHT，同家族 20×","goal":"预先定义每组能回答的比较问题，避免逐图更换有利参照","status":"可绘设计","box":[0,888,529,244]},{"id":"1f","title":"验证设计","level":"设计","how":"患者与切片分列，画开发、内部测试、既有外部评估和锁定后连续入组的时间关系","goal":"告诉读者哪些观察用于提出假设，哪些病例可以检验新假设","status":"已有历史队列，时间队列待收集","box":[529,888,861,244]}]},{"n":2,"short":"表征能力","title":"冻结表征的任务覆盖与迁移","q":"逐步减少下游训练后，哪些病理信号依然可用？","bridge":"多任务结果给出了质量参照。下一步核算每张切片从读取到预测花费的资源。","lead":"2e","w":1391,"h":1131,"src":"Fig2_Frozen_transfer.png","panels":[{"id":"2a","title":"细粒度组织学","level":"固定任务头","how":"8 项组织学与表型点图。三类、六类亚型放首位，癌症检出作参照，3 项外部结果在同行并列。保留分期小样本量","goal":"区分接近饱和的检出任务与仍能拉开差距的细粒度形态识别","status":"已有","box":[0,0,659,395]},{"id":"2b","title":"分子预测","level":"固定任务头","how":"10 项分子任务及其中 5 项外部结果。按标志物与分子分型分组，给 AUROC 和配对差值","goal":"检验形态以外的信号覆盖多少任务，外部表现限定可推广范围","status":"已有","box":[659,0,732,395]},{"id":"2c","title":"治疗反应","level":"固定任务头","how":"病理完全缓解（pCR）总体和两个亚组。平均精确率 AP 旁标阳性率，内外部同列","goal":"判断治疗反应排序能否超过本队列阳性率基线，篇幅限一格","status":"已有，核实标签语义","box":[0,395,495,323]},{"id":"2d","title":"生存与联合 Cox","level":"生存模型","how":"共用三行生存终点。左为患者级十折 C-index 均值与折间标准差，右为 5× 与 20× 在同一联合 Cox 中每标准差的风险比及 95% 区间","goal":"左侧回答风险排序，右侧回答控制高倍风险及临床变量后低倍评分是否仍有关联。全文只在这里讲生存","status":"已有","box":[495,395,896,323]},{"id":"2e","title":"线性探针","level":"线性读出","how":"双任务全标注线性探针。冻结各编码器，图块均值池化后做 L2 归一化，训练同一类正则化逻辑回归，报告独立测试 AUROC","goal":"去掉可学习的空间加权后，比较各模型特征中能被简单读出的判别信息","status":"待特征和线性拟合","box":[0,718,420,413]},{"id":"2f","title":"少样本迁移","level":"线性读出","how":"六类组织学亚型，每类 1、2、4、8、16、32、64 位训练患者，报告重复抽样 Macro-F1 与区间","goal":"固定表征及读出方式，只减少标注量，检验学习曲线","status":"待分析","box":[420,718,470,413]},{"id":"2g","title":"跨患者切片检索","level":"无训练读出","how":"十类组织学切片检索。患者互斥查询集与检索库，余弦相似度、前三近邻和 Macro mAP@10","goal":"去掉分类器训练，检验不同患者之间的组织学相似性是否仍可用于检索","status":"待分析","box":[890,718,501,413]}]},{"n":3,"short":"整片成本","title":"全量读片的成本与任务表现","q":"覆盖相同组织时，Flash 的时间花在了哪里？","focus":"比较全量读取时的计算、显存、数据移动与等待时间。3f 将同批实验的质量和预测 P95 放在一起。","bridge":"计时说明花费有多少。要解释低倍推理能保留什么，先移除任务头，回到同一块组织的特征。","lead":"3f","w":1390,"h":1132,"src":"Fig3_Full_coverage.png","panels":[{"id":"3a","title":"单块计算与显存","level":"编码器","how":"参数量、每块 GFLOPs、固定批量 256 的峰值分配显存，三列共用模型名","goal":"判断编码器计算与显存占用。Flash 的优势集中在显存，CHIEF 的参数量与计算量更低","status":"已有","box":[0,0,717,353]},{"id":"3b","title":"整片工作量","level":"整片成本","how":"按有效组织面积分层，比较每片候选图块、实际编码块和每平方毫米块数","goal":"量化倍率和取块配置改变了多少工作量","status":"已有均值，待逐片分层","box":[717,0,673,353]},{"id":"3c","title":"读入与落盘","level":"整片成本","how":"对同片统计源文件实际读取字节和特征文件落盘字节，统一存储格式","goal":"分开评价输入数据移动和输出存储，不将其写为原始 WSI 变小","status":"待测","box":[0,353,689,335]},{"id":"3d","title":"墙钟分解","level":"整片成本","how":"堆叠读取与传输、编码、写盘墙钟时间。仅有可靠总时的模型用单色显示","goal":"定位 Flash 的剩余耗时，决定图 5 为什么从读取入手","status":"已有提取基准","box":[689,353,701,335]},{"id":"3e","title":"单片延迟","level":"系统级","how":"原片可访问至单片结构化预测完成，按组织量报告 P50、P95 及失败数","goal":"判断平均提取速度能否传到大切片和高延迟病例","status":"待测","box":[0,688,394,444]},{"id":"3f","title":"全量质量与等待","level":"系统级","how":"双任务分面横轴为预测 P95，纵轴为 AUROC。各模型均全量读取，给轻量、强 5× 与 20× 三组参照","goal":"显示每个系统在不调整读取预算时的位置，判断哪些优势来自时间、哪些来自质量","status":"待同批测量","box":[394,688,996,444]}]},{"n":4,"short":"信息保留","title":"跨倍率信息保留与局部差异","q":"低倍还能找回哪些高倍组织关系，哪些视野更困难？","focus":"4a–d 从切片分布深入到同一视野的高维近邻，4e–f 再检查空间关注和预测损失。","bridge":"了解哪些组织关系容易受损后，再主动减少真实读取，观察切片表征和任务质量何时发生变化。","lead":"4d","w":1390,"h":1132,"src":"Fig4_Representation.png","panels":[{"id":"4a","title":"切片 UMAP","level":"冻结表征","how":"切片向量 UMAP。Flash 5×、普通 5×、高倍参照并列，同一批患者分别按癌症检出和分子分型着色。补充按中心着色","goal":"观察标签在冻结表征中的分布，以及类别混合或中心聚集的区域。二维图只用于提出问题","status":"待分析","box":[0,0,1390,236]},{"id":"4b","title":"同视野 CKA","level":"冻结表征","how":"同一物理视野的低倍向量与聚合后的高倍教师向量，按片计算线性中心核对齐度（CKA）。显示正确配对与片内错配差值","goal":"检验不同组织区域之间的整体相似性结构能否跨倍率保留","status":"待配对区域特征","box":[0,236,620,275]},{"id":"4c","title":"片内近邻重合","level":"冻结表征","how":"固定一个查询区域，在同片不同位置分别按 Flash 与教师的高维特征查找近邻。展示实例和前 k 个近邻的重合比例","goal":"当整体结构相似时，最像某一块组织的具体区域是否也能找回来","status":"待分析，复用 4b","box":[620,236,770,275]},{"id":"4d","title":"视野内异质性","level":"冻结表征","how":"按同一 5× 视野内高倍子块特征的离散程度分层。画 Flash 与普通 5× 相对教师的近邻重合率差值，配低、高离散度的原图","goal":"检验一个低倍向量概括多种局部形态时，跨倍率对应在哪些视野变弱","status":"新增探索分析，复用子块","box":[0,511,1390,268]},{"id":"4e","title":"热图与捕获率","level":"任务头空间验证","how":"左为同片 H&E、20× 参照、Flash 5×、普通 5× 热图，右为同片 Capture@10% 的配对差和区间","goal":"把空间示例和全队列定量结果放在一起，检验低倍任务头能否找回高倍任务头的关注位置","status":"待坐标与任务头推理","box":[0,779,635,353]},{"id":"4f","title":"注意力集中与任务损失","level":"任务头失效分析","how":"癌症检出与分子分型并列。横轴高倍注意力集中程度 A50，纵轴全量 5× 相对全量 20× 的真类对数损失差","goal":"从组织位置回到整片预测，识别高倍关注区域集中时是否更易出现低倍损失","status":"待分析，复用 4e","box":[635,779,755,353]}]},{"n":5,"short":"读取预算","title":"读取预算与硬件适用范围","q":"给定等待时间或质量要求，应该读入多少组织？","focus":"5b 衡量特征随采样变化的程度。5c 固定时间看质量，5d 固定质量看时间，5e–f 验证持续运行。","bridge":"在开发集选择读取配置并锁定。用后一批连续病例检验节省的时间能否传递到研究草稿。","lead":"5c","w":1391,"h":1131,"src":"Fig5_Reading_budget.png","panels":[{"id":"5a","title":"读取前选点","level":"读取策略","how":"读取前按候选物理坐标生成空间分层的嵌套顺序，与同数量随机选点对照。并列请求比例、实际覆盖面积、真实读取字节","goal":"检验少选图块是否真的减少读盘，避免将缓存回放当作加速","status":"待坐标与实测","box":[0,0,697,275]},{"id":"5b","title":"切片表征稳定性","level":"冻结表征","how":"同一编码器在不同读取比例下的切片向量与全量向量的余弦距离，附随机重复区间。分层展示异质性较低和较高的切片","goal":"优先回答不依赖 MIL 的表征稳定性问题，识别哪些切片对少读敏感","status":"待特征回放","box":[697,0,694,275]},{"id":"5c","title":"等时间质量","level":"系统级","how":"同一设备和截止时间下，双任务分别画可用配置的 AUROC，另列全部病例按时完成率与失败数。全量 Flash 保留为参照","goal":"固定时间，判断各系统在相同等待条件下能达到什么质量","status":"待同批真实读片","box":[0,275,1391,323]},{"id":"5d","title":"等质量时间","level":"系统级","how":"癌症检出和分子分型在各自预设质量门槛下比较最短达标 P95，同时列未达标项","goal":"固定任务质量，检验 Flash 是否确实减少等待","status":"待测，复用 5c","box":[0,598,703,268]},{"id":"5e","title":"跨设备可运行性","level":"硬件","how":"至少两档实体设备，列固定批量能否运行、调优后最大稳定批量、峰值显存和预测漂移","goal":"将图 3 观察到的低显存开销落实到具体设备的可运行范围","status":"待硬件实测","box":[703,598,688,268]},{"id":"5f","title":"持续负载","level":"硬件","how":"相同到达负载下连续运行，画有效 WSI/小时、P95 随时间变化和失败重试数","goal":"判断短时间优势能否持续，并选出可供时间队列使用的固定配置","status":"待持续运行","box":[0,866,1391,265]}]},{"n":6,"short":"研究交付","title":"从新病例到核验后的研究草稿","q":"固定 Agent 后，图像处理提速能否缩短整例交付时间？","bridge":"以全部入组病例为分母，核算按时通过字段核验的比例。自动核验只评价草稿与输入的一致性。","lead":"6a","w":1390,"h":1132,"src":"Fig6_Laboratory_workflow.png","panels":[{"id":"6a","title":"实验室时间队列","level":"研究流程","how":"锁定设置 → 连续入组 → Flash 预测并存档 → 固定 AI Agent → 研究草稿 → 自动字段核验。真实标签延后关联","goal":"定义实验室时间顺序与 Agent 的输入边界","status":"可绘方案，待实施","box":[0,0,1390,259]},{"id":"6b","title":"新病例可靠性","level":"系统级","how":"新病例的癌症检出、分子分型及适用时的 pCR。比较锁定 Flash、全量 Flash 和强参照的任务质量、灵敏度或召回率及校准","goal":"验证图 5 选定的配置能否维持预测要求，单独报告缺失标签与失败","status":"待新病例真值","box":[0,259,757,364]},{"id":"6c","title":"整例字段就绪","level":"系统级","how":"从病例全部所需原片可用到全部必需字段齐备，按单片与多片病例展示累计完成比例","goal":"观察单片加速如何转化为整例可用结果，包含排队和多片汇总","status":"待真实日志","box":[757,259,633,364]},{"id":"6d","title":"配对时间传递","level":"工作流","how":"同例配对展示 WSI 到结构化结果、首个文本标记、生成结束、核验结束的时间点。并列前端省时与整例最终省时","goal":"定量说明 Flash 节省的时间有多少保留到草稿交付","status":"待配对计时","box":[0,623,1390,223]},{"id":"6e","title":"草稿字段保真","level":"工作流","how":"对照结构化输入，按字段统计遗漏、冲突、无依据新增及有效拒答。按预设规则检查必需字段完整性","goal":"确定一份草稿能否计入核验通过，分开评价文本保真和病理预测准确性","status":"待自动核验","box":[0,846,619,286]},{"id":"6f","title":"按时且通过","level":"工作流","how":"固定截止时间内完成且必需字段通过核验的病例数除以全部入组病例数。分列迟到、未通过和技术失败","goal":"用一个病例级终点回答实际交付是否改善","status":"待连续运行","box":[619,846,771,286]}]}];
+const $ = id=>document.getElementById(id), paper=$('paper'), all=figures.flatMap(f=>f.panels);
+let current=null,sel=null,mode='fit';
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const url=p=>'#fig'+p.id[0]+'/'+p.id;
+const names=f=>'<span class="figid">FIGURE　0'+f.n+'</span><span class="count">'+f.panels.length+' 张子图</span>';
+const srcImg=f=>'<div class="image"><img width="'+f.w+'" height="'+f.h+'" src="'+f.src+'" alt="'+esc(f.title)+'"></div>';
+for(const f of figures){
+ $('nav').insertAdjacentHTML('beforeend','<a href="#fig'+f.n+'"><b>0'+f.n+'</b>'+f.short+'</a>');
+ $('gallery').insertAdjacentHTML('beforeend','<a class="card" href="#fig'+f.n+'">'+srcImg(f)+'<div class="caption"><div class="row">'+names(f)+'</div><h2>'+f.title+'</h2><p>'+f.q+'</p></div></a>');
+ if(f.n>=3&&f.n<=5)$('comparison').insertAdjacentHTML('beforeend','<article class="card"><a href="#fig'+f.n+'">'+srcImg(f)+'<div class="caption"><div class="row">'+names(f)+'</div><h2>'+f.title+'</h2><p>'+f.focus+'</p></div></a><div class="spots">'+f.panels.map(p=>'<a href="'+url(p)+'">'+p.id+' '+p.title+'</a>').join('')+'</div></article>');
+}
+function setMode(m){
+ mode=m;paper.classList.toggle('fitwidth',m==='width');paper.classList.toggle('pix',m==='pixel');
+ $('fit').textContent=m==='width'?'适应整图':'适应宽度';$('zoom').textContent=m==='pixel'?'适应整图':'原始尺寸';
+ $('viewport').scrollTo(0,0);
+}
+function crop(node){
+ let [x,y,w,h]=sel.box;node.style.setProperty('--pr',w/h);node.replaceChildren();
+ let im=new Image();im.alt=sel.id+' '+sel.title;
+ im.src=current.src;im.style.cssText='width:'+100*current.w/w+'%;height:'+100*current.h/h+'%;left:'+-100*x/w+'%;top:'+-100*y/h+'%;';
+ node.append(im);
+}
+function refresh(){
+ if(!sel)return;
+ crop($('crop')); if($('lightbox').open)lightContent();
+}
+function choose(p){
+ sel=p;document.title=p.id+' '+p.title+' · BRIGHT-Flash V4.3';
+ for(let q of current.panels){$('hit'+q.id).setAttribute('aria-pressed',p.id===q.id?'true':'false');$('tab'+q.id).classList.toggle('active',p.id===q.id)}
+ $('pid').textContent=p.id;$('pname').textContent=p.title;$('layer').textContent=p.level;
+ $('how').textContent=p.how;$('purpose').textContent=p.goal;$('progress').textContent=p.status;
+ $('dims').textContent=p.box[2]+' × '+p.box[3]+' px';
+ refresh()
+}
+function build(f){
+ current=f;const n=f.n;
+ $('num').textContent='Fig. '+n;$('bigTitle').textContent=f.title;$('transition').textContent=f.bridge;
+ $('next').href=n===6?'#all':'#fig'+(n+1);$('next').textContent=n===6?'六图总览 →':'图 '+(n+1)+' →';
+ $('base').src=f.src;$('base').alt='Figure '+n+' · '+f.title;
+ $('base').width=f.w;$('base').height=f.h;$('download').href=f.src;$('download').download=f.src;
+ paper.className='paper';paper.style.setProperty('--r',f.w/f.h);paper.style.setProperty('--px',f.w+'px');
+ paper.querySelectorAll('.hit').forEach(b=>b.remove());$('tabs').replaceChildren();$('tabs').style.setProperty('--n',f.panels.length);
+ for(let p of f.panels){
+   const [x,y,w,h]=p.box,b=document.createElement('button');b.className='hit';b.id='hit'+p.id;b.setAttribute('aria-label',p.id+' '+p.title);b.title=p.id+' '+p.title;
+   b.style.cssText='left:'+x/f.w*100+'%;top:'+y/f.h*100+'%;width:'+w/f.w*100+'%;height:'+h/f.h*100+'%';
+   b.onclick=()=>{if(sel?.id===p.id&&innerWidth>930){openLight();return}location.hash=url(p);if(innerWidth<=930)$('aside').scrollIntoView({block:'start',behavior:'smooth'})};
+   paper.append(b);
+   let t=document.createElement('a');t.id='tab'+p.id;t.textContent=p.id;t.href=url(p);t.title=p.title;$('tabs').append(t);
+ }
+ setMode('fit')
+}
+function render(){
+ const hash=location.hash||'#all',match=/^#fig([1-6])(?:\/([1-6][a-g]))?$/.exec(hash);
+ const group=match?'#fig'+match[1]:hash==='#focus'?'#focus':'#all';
+ $('overview').hidden=group!=='#all';$('compare').hidden=group!=='#focus';$('detail').hidden=!match;
+ document.querySelectorAll('nav a,#focusLink').forEach(a=>{const on=a.getAttribute('href')===group;a.classList.toggle('active',on);if(on){a.setAttribute('aria-current','page');if(a.parentElement.tagName==='NAV'){const nav=$('nav');nav.scrollLeft=a.offsetLeft-nav.offsetLeft-30}}else a.removeAttribute('aria-current')});
+ if(!match){sel=null;current=null;$('lightbox').close();document.title='BRIGHT-Flash · '+(group==='#focus'?'图 3–5 联读':'六图总览')+' · V4.3';window.scrollTo(0,0);return}
+ let f=figures[+match[1]-1],p=f.panels.find(k=>k.id===match[2])||f.panels.find(k=>k.id===f.lead)||f.panels[0];
+ if(f!==current){build(f);window.scrollTo(0,0)}
+ choose(p)
+}
+function lightContent(){
+ $('lightTitle').textContent=sel.id+'　'+sel.title;const node=document.createElement('div');node.className='crop';crop(node);$('modalImage').replaceChildren(node);
+ $('back').disabled=sel===all[0];$('forward').disabled=sel===all[all.length-1]
+}
+function openLight(){lightContent();$('lightbox').showModal()}
+function step(d){const next=all[all.indexOf(sel)+d];if(next)location.hash=url(next)}
+$('preview').onclick=$('enlarge').onclick=openLight;$('close').onclick=()=>$('lightbox').close();
+$('back').onclick=()=>step(-1);$('forward').onclick=()=>step(1);
+$('fit').onclick=()=>setMode(mode==='width'?'fit':'width');$('zoom').onclick=()=>setMode(mode==='pixel'?'fit':'pixel');$('print').onclick=()=>window.print();
+document.addEventListener('keydown',e=>{if(e.metaKey||e.altKey||e.ctrlKey||!sel)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+ if(e.key==='Escape'&&!$('lightbox').open)location.hash='#all'
+});
+window.addEventListener('hashchange',render);render();
+</script></body></html>
